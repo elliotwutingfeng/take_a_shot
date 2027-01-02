@@ -1,6 +1,6 @@
 [project]
 dependencies = [
-  "pillow==13.0.0",
+  "pillow==13.1.0",
   "selenium==4.55.0",
   "typing-extensions==4.16.0",
 ]
